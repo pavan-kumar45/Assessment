@@ -21,15 +21,15 @@ services:
       retries: 5
       start_period: 30s
 
+# ... (After)
   backend:
     build: ./capstone-backend
     container_name: capstone-backend
     restart: unless-stopped
     ports:
       - "8000:8000"
-    environment:
-      - MONGODB_URI=mongodb://admin:pass@mongo:27017/questions_database?authSource=admin
-      - FRONTEND_ORIGINS=http://localhost:3000
+    env_file: # <-- Replace 'environment' with 'env_file'
+      - ./capstone-backend/.env
     depends_on:
       mongo:
         condition: service_healthy
