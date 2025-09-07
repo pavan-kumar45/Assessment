@@ -1,0 +1,13 @@
+uvicorn main:app --reload
+http://127.0.0.1:8000/docs#/
+
+
+
+source myenv/bin/activate
+
+python evaluation_consumer.py
+
+docker compose down
+docker compose up --build -d mongo mongo-express backend
+
+docker compose up -d 

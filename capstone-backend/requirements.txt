@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+chromadb
+langgraph
+llama-index
+llama-index-llms-groq
+llama-index-embeddings-huggingface
+llama-index-vector-stores-chroma
+langchain-groq
+groq
+pymongo
+python-multipart

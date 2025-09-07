@@ -1,0 +1,22 @@
+# Environment Configuration Template
+# Copy this to .env and update the values as needed
+
+# MongoDB Configuration
+# For local development with Docker Compose
+MONGODB_URI=mongodb://admin:pass@mongo:27017/?authSource=admin
+
+# For local development without Docker
+# MONGODB_URI=mongodb://localhost:27017/
+
+# For MongoDB Atlas (production)
+# MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/database_name?retryWrites=true&w=majority
+
+# Frontend Origins (comma-separated for multiple origins)
+# For local development
+FRONTEND_ORIGINS=http://localhost:3000
+
+# For production with multiple origins
+# FRONTEND_ORIGINS=https://yourdomain.com,https://www.yourdomain.com
+
+# Groq API Key (consider moving to environment variable for security)
+# GROQ_API_KEY=your_groq_api_key_here
